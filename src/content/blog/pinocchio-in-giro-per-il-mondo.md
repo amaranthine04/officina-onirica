@@ -2,19 +2,11 @@
 title: "Pinocchio in giro per il mondo: la mostra e le opere del laboratorio"
 date: 2026-12-12
 description: "Inaugurazione sabato 12 dicembre alle 18:00 alla ex Chiesa di San Giulio, Cassano Magnago. In mostra anche le opere realizzate con l'associazione Più di 21."
-image: /images/evento-pinocchio.jpeg
+image: /images/fotoevento1.webp
 ---
 
-<picture>
-  <source srcset="/images/evento-pinocchio.webp" type="image/webp" />
-  <img
-    src="/images/evento-pinocchio.jpeg"
-    alt="Locandina della mostra Pinocchio in giro per il mondo, a cura dell'Associazione culturale Futura: inaugurazione sabato 12 dicembre 2026 ore 18.00, ex Chiesa di San Giulio, Cassano Magnago"
-    style="display:block;width:100%;max-width:560px;margin:0 auto 2rem;"
-    fetchpriority="high"
-    decoding="async"
-  />
-</picture>
+<div class="grid grid-cols-1 items-center gap-8 md:relative md:left-1/2 md:w-[min(56rem,calc(100vw-3rem))] md:-translate-x-1/2 md:grid-cols-2 md:gap-12">
+<div class="space-y-4">
 
 Sabato 12 dicembre alle 18:00 si inaugura **"Pinocchio in giro per il mondo"**, una mostra di libri illustrati di Pinocchio nelle lingue del mondo, promossa dall'Associazione culturale Futura con il patrocinio del Comune di Cassano Magnago. Appuntamento alla ex Chiesa di San Giulio, in Via San Giulio 198.
 
@@ -22,9 +14,22 @@ Alla mostra saranno presenti anche le sculture e i disegni realizzati in atelier
 
 La mostra sarà visitabile per tutta la giornata di domenica 13 dicembre. Sono invitati tutti a portare i disegni dei bambini ispirati alla fiaba: verranno esposti e in futuro pubblicati.
 
+</div>
+<picture>
+  <source srcset="/images/evento-pinocchio.webp" type="image/webp" />
+  <img
+    src="/images/evento-pinocchio.jpeg"
+    alt="Locandina della mostra Pinocchio in giro per il mondo, a cura dell'Associazione culturale Futura: inaugurazione sabato 12 dicembre 2026 ore 18.00, ex Chiesa di San Giulio, Cassano Magnago"
+    class="block h-auto w-full"
+    fetchpriority="high"
+    decoding="async"
+  />
+</picture>
+</div>
+
 ## Le opere del laboratorio
 
-<div class="oo-gallery" style="display:grid;grid-template-columns:repeat(2,1fr);gap:0.5rem;margin-top:1.5rem;">
+<div class="oo-gallery mt-6 grid grid-cols-2 gap-2 md:grid-cols-3">
 
   <button class="oo-thumb" data-webp="/images/fotoevento1.webp" data-src="/images/fotoevento1.jpeg" data-alt="Disegno a pennarello ispirato a Pinocchio: il burattino di legno, la volpe arancione e il gatto grigio davanti a un grande albero marrone, su uno sfondo notturno azzurro e verde con stelle arancioni a sei punte e fiori rossi sul prato" style="all:unset;cursor:zoom-in;display:block;overflow:hidden;aspect-ratio:3/4;">
     <picture>
